@@ -1,0 +1,229 @@
+
+/* Modern BCA Portfolio Design */
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #0b1120;
+    color: #e5e7eb;
+}
+
+/* Header */
+
+header h2 {
+    margin: 0;
+    letter-spacing: 1px;
+}
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #041326;
+}
+
+
+.header-account {
+    display: flex;
+    gap: 15px;
+}
+
+.header-account a {
+    color: #00bfff;
+    text-decoration: none;
+    padding: 10px 18px;
+    border: 1px solid #00bfff;
+    border-radius: 6px;
+}
+
+/* Navigation */
+nav {
+    background: #172640;
+    padding: 18px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Hero Section */
+.hero {
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #111c32, #1e3a5f);
+}
+
+.hero h1 {
+    color: #38bdf8;
+    font-size: 38px;
+}
+
+.hero p {
+    color: #d1d5db;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #38bdf8;
+    color: #07111f;
+    transform: translateY(-4px);
+}
+
+/* Project Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #172640;
+    padding: 28px;
+    width: 280px;
+    border-radius: 14px;
+    border: 1px solid #29415f;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(56,189,248,0.15);
+}
+
+.card h3 {
+    color: #38bdf8;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+
+
+
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+footer {
+    background: #041326;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin: 0;
+}
+
+footer h3 {
+    color: #00bfff;
+    font-size: 25px;
+}
+
+.social-links {
+    margin: 20px 0;
+}
+
+.social-links a {
+    color: #00bfff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    color: white;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #aaa;
+    margin-top: 20px;
+}
+/* Basic Responsive Design */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: Arial, sans-serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+section {
+    width: 100%;
+}
+/* Mobile Responsive */
+
+@media screen and (max-width: 768px) {
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    #home h2 {
+        font-size: 24px;
+    }
+
+    #projects h1,
+    #contact h1 {
+        font-size: 30px;
+    }
+
+    .project-card,
+    .contact-info {
+        width: 100%;
+        padding: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+}
